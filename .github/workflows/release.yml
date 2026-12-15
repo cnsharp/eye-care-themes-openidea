@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # create the GitHub Release and upload the .oiplugin asset
 
 jobs:
   build:
@@ -81,3 +81,11 @@ jobs:
           name: ${{ env.ARTIFACT_NAME }}
           path: dist/*.oiplugin
           if-no-files-found: error
+
+      - name: Publish GitHub Release
+        # Tag pushes create a Release at that tag; manual runs create one at
+        # the current commit. The signed .oiplugin is attached as a download.
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.oiplugin
+          generate_release_notes: true
