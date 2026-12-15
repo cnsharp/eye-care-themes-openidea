@@ -46,14 +46,17 @@ jobs:
           fi
           echo "id: $PLUGIN_ID, version: $VERSION"
 
-      - name: Install Rust
-        uses: dtolnay/rust-toolchain@stable
-
-      - name: Cache cargo
-        uses: Swatinem/rust-cache@v2
-
-      - name: Install openidea-plugin CLI
-        run: cargo install --locked --git https://github.com/l0ng-ai/openidea ide-host --bin openidea-plugin
+      - name: Install openidea-plugin CLI (prebuilt)
+        # Download the official prebuilt CLI instead of compiling from source
+        # (cargo install pulls the whole ide-host workspace and takes 10+ min).
+        run: |
+          set -euo pipefail
+          BASE="https://github.com/l0ng-ai/openidea/releases/latest/download"
+          curl -fsSL "$BASE/openidea-plugin-linux-x86_64.gz" -o openidea-plugin.gz
+          gunzip -f openidea-plugin.gz
+          chmod +x openidea-plugin
+          sudo mv openidea-plugin /usr/local/bin/openidea-plugin
+          openidea-plugin --help | head -1
 
       - name: Write signing key from secret
         env:
