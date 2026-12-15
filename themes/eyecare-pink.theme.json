@@ -1,0 +1,42 @@
+// Pink Sand: a soft, low-glare light theme. The tint replaces the default
+// white surfaces; text, borders, selection and syntax keep the light base.
+// Ported from the IntelliJ Eye Care Themes plugin.
+{
+  "id": "eyecare-pink",
+  "name": "Pink Sand",
+  "kind": "light",
+  "tokens": {
+    // Surfaces — the eye-care tint
+    "--bg-app": "#FDE6E0",
+    "--bg-elev": "#FDE6E0",
+    "--bg-popup": "#FDE6E0",
+    "--bg-floating-toolbar": "#FDE6E0",
+    "--bg-backdrop": "#FDE6E0",
+    "--bg-input": "#FDE6E0",
+
+    // Hover: a slightly deeper tint so it stays visible on tinted chrome
+    "--bg-hover": "color-mix(in srgb, #FDE6E0 88%, #000000)",
+    "--bg-control-hover": "color-mix(in srgb, #FDE6E0 88%, #000000)",
+    // Selected row: deeper tint so it stands out against the tinted menu
+    "--bg-tree-selected": "color-mix(in srgb, #FDE6E0 78%, #000000)",
+    "--bg-selected": "color-mix(in srgb, #FDE6E0 78%, #000000)",
+
+    // Islands / chrome surfaces
+    "--bg-frame": "#FDE6E0",
+    "--bg-island": "#FDE6E0",
+    "--bg-field": "#FDE6E0",
+    "--bg-checkbox": "#FDE6E0",
+    "--bg-toggle-off": "#FDE6E0",
+    "--bg-dialog": "#FDE6E0",
+    "--bg-popup-inline": "#FDE6E0",
+    "--bg-popup-advertiser": "#FDE6E0",
+    "--bg-button": "#FDE6E0",
+    "--bg-control": "#FDE6E0",
+    "--bg-tooltip": "#FDE6E0",
+    "--bg-tab-selected-inactive": "#FDE6E0",
+    "--bg-tree-selected-inactive": "#FDE6E0",
+
+    // Links (as in the IntelliJ version)
+    "--link": "#0055B3"
+  }
+}

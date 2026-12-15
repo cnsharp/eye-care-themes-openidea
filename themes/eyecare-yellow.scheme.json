@@ -1,0 +1,11 @@
+// Almond Yellow editor scheme: keeps the eye-care tint on editor surfaces.
+// Syntax colours keep the light base of the theme.
+{
+  "name": "Almond Yellow",
+  "tokens": {
+    "--bg-editor": "#FAF9DE",
+    "--bg-editor-inline": "#FAF9DE",
+    "--bg-editor-banner": "#FAF9DE",
+    "--bg-matched-brace": "color-mix(in srgb, #FAF9DE 80%, #000000)"
+  }
+}

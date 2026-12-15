@@ -1,0 +1,11 @@
+// Pink Sand editor scheme: keeps the eye-care tint on editor surfaces.
+// Syntax colours keep the light base of the theme.
+{
+  "name": "Pink Sand",
+  "tokens": {
+    "--bg-editor": "#FDE6E0",
+    "--bg-editor-inline": "#FDE6E0",
+    "--bg-editor-banner": "#FDE6E0",
+    "--bg-matched-brace": "color-mix(in srgb, #FDE6E0 80%, #000000)"
+  }
+}

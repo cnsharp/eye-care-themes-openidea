@@ -1,0 +1,42 @@
+// Almond Yellow: a soft, low-glare light theme. The tint replaces the default
+// white surfaces; text, borders, selection and syntax keep the light base.
+// Ported from the IntelliJ Eye Care Themes plugin.
+{
+  "id": "eyecare-yellow",
+  "name": "Almond Yellow",
+  "kind": "light",
+  "tokens": {
+    // Surfaces — the eye-care tint
+    "--bg-app": "#FAF9DE",
+    "--bg-elev": "#FAF9DE",
+    "--bg-popup": "#FAF9DE",
+    "--bg-floating-toolbar": "#FAF9DE",
+    "--bg-backdrop": "#FAF9DE",
+    "--bg-input": "#FAF9DE",
+
+    // Hover: a slightly deeper tint so it stays visible on tinted chrome
+    "--bg-hover": "color-mix(in srgb, #FAF9DE 88%, #000000)",
+    "--bg-control-hover": "color-mix(in srgb, #FAF9DE 88%, #000000)",
+    // Selected row: deeper tint so it stands out against the tinted menu
+    "--bg-tree-selected": "color-mix(in srgb, #FAF9DE 78%, #000000)",
+    "--bg-selected": "color-mix(in srgb, #FAF9DE 78%, #000000)",
+
+    // Islands / chrome surfaces
+    "--bg-frame": "#FAF9DE",
+    "--bg-island": "#FAF9DE",
+    "--bg-field": "#FAF9DE",
+    "--bg-checkbox": "#FAF9DE",
+    "--bg-toggle-off": "#FAF9DE",
+    "--bg-dialog": "#FAF9DE",
+    "--bg-popup-inline": "#FAF9DE",
+    "--bg-popup-advertiser": "#FAF9DE",
+    "--bg-button": "#FAF9DE",
+    "--bg-control": "#FAF9DE",
+    "--bg-tooltip": "#FAF9DE",
+    "--bg-tab-selected-inactive": "#FAF9DE",
+    "--bg-tree-selected-inactive": "#FAF9DE",
+
+    // Links (as in the IntelliJ version)
+    "--link": "#0055B3"
+  }
+}

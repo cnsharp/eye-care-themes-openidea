@@ -1,0 +1,80 @@
+name: Build Package
+
+on:
+  push:
+    tags:
+      - "v*" # e.g. v0.1.0 — matches the version in plugin.toml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Read plugin id and verify tag
+        run: |
+          PLUGIN_ID="$(sed -nE 's/^[[:space:]]*id[[:space:]]*=[[:space:]]*"([^"]+)".*/\1/p' plugin.toml | head -n 1)"
+          VERSION="$(sed -nE 's/^[[:space:]]*version[[:space:]]*=[[:space:]]*"([^"]+)".*/\1/p' plugin.toml | head -n 1)"
+          if [ -z "$PLUGIN_ID" ] || [ -z "$VERSION" ]; then
+            echo "could not read id/version from plugin.toml" >&2
+            exit 1
+          fi
+          echo "PLUGIN_ID=$PLUGIN_ID" >> "$GITHUB_ENV"
+          # OpenIDEA constraint: a signed plugin id is "<publisher>.<name>".
+          # Derive the publisher from the id's first dotted segment (cnsharp.eyecare -> cnsharp).
+          PUBLISHER="${PLUGIN_ID%%.*}"
+          if [ "$PUBLISHER" = "$PLUGIN_ID" ]; then
+            echo "plugin id '$PLUGIN_ID' has no publisher prefix (<publisher>.<name>)" >&2
+            exit 1
+          fi
+          echo "PUBLISHER=$PUBLISHER" >> "$GITHUB_ENV"
+          # Artifact name = plugin.toml `name` slug: "Eye Care Themes" -> "eye-care-themes".
+          PLUGIN_NAME="$(sed -nE 's/^[[:space:]]*name[[:space:]]*=[[:space:]]*"([^"]+)".*/\1/p' plugin.toml | head -n 1)"
+          ARTIFACT_NAME="$(printf '%s' "$PLUGIN_NAME" | tr '[:upper:]' '[:lower:]' | tr -cs '[:alnum:]' '-' | sed 's/^-//; s/-$//')"
+          echo "ARTIFACT_NAME=$ARTIFACT_NAME" >> "$GITHUB_ENV"
+          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            TAG="${GITHUB_REF_NAME#v}"
+            if [ "$TAG" != "$VERSION" ]; then
+              echo "tag '$GITHUB_REF_NAME' (v$TAG) does not match plugin.toml version '$VERSION'" >&2
+              exit 1
+            fi
+          fi
+          echo "id: $PLUGIN_ID, version: $VERSION"
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache cargo
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install openidea-plugin CLI
+        run: cargo install --locked --git https://github.com/l0ng-ai/openidea ide-host --bin openidea-plugin
+
+      - name: Write signing key from secret
+        env:
+          SIGNING_KEY: ${{ secrets.OPENIDEA_SIGNING_KEY }}
+        run: |
+          if [ -z "${SIGNING_KEY}" ]; then
+            echo "secret OPENIDEA_SIGNING_KEY is required to build a signed package" >&2
+            exit 1
+          fi
+          printf '%s' "$SIGNING_KEY" > signing.key
+
+      - name: Package (signed)
+        run: ./package.sh --key signing.key --publisher "$PUBLISHER"
+
+      - name: Remove signing key
+        if: always()
+        run: rm -f signing.key
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.ARTIFACT_NAME }}
+          path: dist/*.oiplugin
+          if-no-files-found: error

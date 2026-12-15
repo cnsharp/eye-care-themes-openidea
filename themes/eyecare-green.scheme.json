@@ -1,0 +1,11 @@
+// Light Green editor scheme: keeps the eye-care tint on editor surfaces.
+// Syntax colours keep the light base of the theme.
+{
+  "name": "Light Green",
+  "tokens": {
+    "--bg-editor": "#C7EDCC",
+    "--bg-editor-inline": "#C7EDCC",
+    "--bg-editor-banner": "#C7EDCC",
+    "--bg-matched-brace": "color-mix(in srgb, #C7EDCC 80%, #000000)"
+  }
+}

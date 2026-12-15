@@ -1,0 +1,34 @@
+id = "cnsharp.eyecare"
+name = "Eye Care Themes"
+version = "0.1.0"
+description = "Five soft, low-glare light themes (green, yellow, pink, blue and lavender) that tint the whole IDE instead of the default all-white UI."
+authors = ["CnSharp Studio <support@cnsharp.com>"]
+homepage = "https://www.cnsharp.com"
+license = "MIT"
+change-notes = "0.1.0 — OpenIDEA port of the IntelliJ Eye Care Themes plugin."
+categories = ["themes"]
+engines.openidea = "^1.18"
+
+# Data-only theme plugin: no WASM and no capabilities, as in OpenIDEA's model.
+# The five themes are selected in Settings › Appearance › Theme or via
+# Quick Switch Scheme › Theme (the built-in theme picker).
+
+[[contributes.themes]]
+path = "themes/eyecare-green.theme.json"
+editor-scheme = "themes/eyecare-green.scheme.json"
+
+[[contributes.themes]]
+path = "themes/eyecare-yellow.theme.json"
+editor-scheme = "themes/eyecare-yellow.scheme.json"
+
+[[contributes.themes]]
+path = "themes/eyecare-pink.theme.json"
+editor-scheme = "themes/eyecare-pink.scheme.json"
+
+[[contributes.themes]]
+path = "themes/eyecare-blue.theme.json"
+editor-scheme = "themes/eyecare-blue.scheme.json"
+
+[[contributes.themes]]
+path = "themes/eyecare-lavender.theme.json"
+editor-scheme = "themes/eyecare-lavender.scheme.json"

@@ -1,0 +1,42 @@
+// Lavender: a soft, low-glare light theme. The tint replaces the default
+// white surfaces; text, borders, selection and syntax keep the light base.
+// Ported from the IntelliJ Eye Care Themes plugin.
+{
+  "id": "eyecare-lavender",
+  "name": "Lavender",
+  "kind": "light",
+  "tokens": {
+    // Surfaces — the eye-care tint
+    "--bg-app": "#E6E6FA",
+    "--bg-elev": "#E6E6FA",
+    "--bg-popup": "#E6E6FA",
+    "--bg-floating-toolbar": "#E6E6FA",
+    "--bg-backdrop": "#E6E6FA",
+    "--bg-input": "#E6E6FA",
+
+    // Hover: a slightly deeper tint so it stays visible on tinted chrome
+    "--bg-hover": "color-mix(in srgb, #E6E6FA 88%, #000000)",
+    "--bg-control-hover": "color-mix(in srgb, #E6E6FA 88%, #000000)",
+    // Selected row: deeper tint so it stands out against the tinted menu
+    "--bg-tree-selected": "color-mix(in srgb, #E6E6FA 78%, #000000)",
+    "--bg-selected": "color-mix(in srgb, #E6E6FA 78%, #000000)",
+
+    // Islands / chrome surfaces
+    "--bg-frame": "#E6E6FA",
+    "--bg-island": "#E6E6FA",
+    "--bg-field": "#E6E6FA",
+    "--bg-checkbox": "#E6E6FA",
+    "--bg-toggle-off": "#E6E6FA",
+    "--bg-dialog": "#E6E6FA",
+    "--bg-popup-inline": "#E6E6FA",
+    "--bg-popup-advertiser": "#E6E6FA",
+    "--bg-button": "#E6E6FA",
+    "--bg-control": "#E6E6FA",
+    "--bg-tooltip": "#E6E6FA",
+    "--bg-tab-selected-inactive": "#E6E6FA",
+    "--bg-tree-selected-inactive": "#E6E6FA",
+
+    // Links (as in the IntelliJ version)
+    "--link": "#0055B3"
+  }
+}

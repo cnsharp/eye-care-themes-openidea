@@ -1,0 +1,42 @@
+// Light Green: a soft, low-glare light theme. The tint replaces the default
+// white surfaces; text, borders, selection and syntax keep the light base.
+// Ported from the IntelliJ Eye Care Themes plugin.
+{
+  "id": "eyecare-green",
+  "name": "Light Green",
+  "kind": "light",
+  "tokens": {
+    // Surfaces — the eye-care tint
+    "--bg-app": "#C7EDCC",
+    "--bg-elev": "#C7EDCC",
+    "--bg-popup": "#C7EDCC",
+    "--bg-floating-toolbar": "#C7EDCC",
+    "--bg-backdrop": "#C7EDCC",
+    "--bg-input": "#C7EDCC",
+
+    // Hover: a slightly deeper tint so it stays visible on tinted chrome
+    "--bg-hover": "color-mix(in srgb, #C7EDCC 88%, #000000)",
+    "--bg-control-hover": "color-mix(in srgb, #C7EDCC 88%, #000000)",
+    // Selected row: deeper tint so it stands out against the tinted menu
+    "--bg-tree-selected": "color-mix(in srgb, #C7EDCC 78%, #000000)",
+    "--bg-selected": "color-mix(in srgb, #C7EDCC 78%, #000000)",
+
+    // Islands / chrome surfaces
+    "--bg-frame": "#C7EDCC",
+    "--bg-island": "#C7EDCC",
+    "--bg-field": "#C7EDCC",
+    "--bg-checkbox": "#C7EDCC",
+    "--bg-toggle-off": "#C7EDCC",
+    "--bg-dialog": "#C7EDCC",
+    "--bg-popup-inline": "#C7EDCC",
+    "--bg-popup-advertiser": "#C7EDCC",
+    "--bg-button": "#C7EDCC",
+    "--bg-control": "#C7EDCC",
+    "--bg-tooltip": "#C7EDCC",
+    "--bg-tab-selected-inactive": "#C7EDCC",
+    "--bg-tree-selected-inactive": "#C7EDCC",
+
+    // Links (as in the IntelliJ version)
+    "--link": "#0055B3"
+  }
+}
