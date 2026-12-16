@@ -7,6 +7,7 @@ homepage = "https://www.cnsharp.com"
 license = "MIT"
 change-notes = "0.2.0 — Added tinted borders so panel dividers and input outlines stay visible on the eye-care tint."
 categories = ["themes"]
+icon = "icon.svg"
 engines.openidea = "^1.18"
 
 # Data-only theme plugin: no WASM and no capabilities, as in OpenIDEA's model.
