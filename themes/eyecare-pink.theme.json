@@ -36,6 +36,20 @@
     "--bg-tab-selected-inactive": "#FDE6E0",
     "--bg-tree-selected-inactive": "#FDE6E0",
 
+    // Borders: a deeper tint of the base so dividers, input outlines and
+    // panel separators stay visible on the tinted chrome.
+    "--border": "color-mix(in srgb, #FDE6E0 80%, #000000)",
+    "--border-strong": "color-mix(in srgb, #FDE6E0 70%, #000000)",
+    "--border-popup": "color-mix(in srgb, #FDE6E0 80%, #000000)",
+    "--border-window": "color-mix(in srgb, #FDE6E0 70%, #000000)",
+    "--border-editor-tabs": "color-mix(in srgb, #FDE6E0 80%, #000000)",
+    "--border-button": "color-mix(in srgb, #FDE6E0 70%, #000000)",
+    "--border-checkbox": "color-mix(in srgb, #FDE6E0 70%, #000000)",
+    "--border-toggle": "color-mix(in srgb, #FDE6E0 70%, #000000)",
+    "--border-tab-selected-inactive": "color-mix(in srgb, #FDE6E0 70%, #000000)",
+    "--control-off": "color-mix(in srgb, #FDE6E0 70%, #000000)",
+    "--focus-ring-soft": "color-mix(in srgb, #FDE6E0 60%, #000000)",
+
     // Links (as in the IntelliJ version)
     "--link": "#0055B3"
   }
