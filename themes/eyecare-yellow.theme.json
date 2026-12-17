@@ -8,10 +8,10 @@
   "tokens": {
     // Surfaces — the eye-care tint
     "--bg-app": "#FAF9DE",
-    "--bg-elev": "#FAF9DE",
+    "--bg-elev": "color-mix(in srgb, #FAF9DE 92%, #000000)",
     "--bg-popup": "#FAF9DE",
     "--bg-floating-toolbar": "#FAF9DE",
-    "--bg-backdrop": "#FAF9DE",
+    "--bg-backdrop": "color-mix(in srgb, #FAF9DE 84%, #000000)",
     "--bg-input": "#FAF9DE",
 
     // Hover: a slightly deeper tint so it stays visible on tinted chrome
@@ -22,19 +22,19 @@
     "--bg-selected": "color-mix(in srgb, #FAF9DE 78%, #000000)",
 
     // Islands / chrome surfaces
-    "--bg-frame": "#FAF9DE",
+    "--bg-frame": "color-mix(in srgb, #FAF9DE 84%, #000000)",
     "--bg-island": "#FAF9DE",
     "--bg-field": "#FAF9DE",
     "--bg-checkbox": "#FAF9DE",
     "--bg-toggle-off": "#FAF9DE",
-    "--bg-dialog": "#FAF9DE",
-    "--bg-popup-inline": "#FAF9DE",
-    "--bg-popup-advertiser": "#FAF9DE",
+    "--bg-dialog": "color-mix(in srgb, #FAF9DE 92%, #000000)",
+    "--bg-popup-inline": "color-mix(in srgb, #FAF9DE 92%, #000000)",
+    "--bg-popup-advertiser": "color-mix(in srgb, #FAF9DE 92%, #000000)",
     "--bg-button": "#FAF9DE",
     "--bg-control": "#FAF9DE",
     "--bg-tooltip": "#FAF9DE",
-    "--bg-tab-selected-inactive": "#FAF9DE",
-    "--bg-tree-selected-inactive": "#FAF9DE",
+    "--bg-tab-selected-inactive": "color-mix(in srgb, #FAF9DE 84%, #000000)",
+    "--bg-tree-selected-inactive": "color-mix(in srgb, #FAF9DE 84%, #000000)",
 
     // Borders: a deeper tint of the base so dividers, input outlines and
     // panel separators stay visible on the tinted chrome.

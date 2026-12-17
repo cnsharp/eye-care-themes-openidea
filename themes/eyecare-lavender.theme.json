@@ -8,10 +8,10 @@
   "tokens": {
     // Surfaces — the eye-care tint
     "--bg-app": "#E6E6FA",
-    "--bg-elev": "#E6E6FA",
+    "--bg-elev": "color-mix(in srgb, #E6E6FA 92%, #000000)",
     "--bg-popup": "#E6E6FA",
     "--bg-floating-toolbar": "#E6E6FA",
-    "--bg-backdrop": "#E6E6FA",
+    "--bg-backdrop": "color-mix(in srgb, #E6E6FA 84%, #000000)",
     "--bg-input": "#E6E6FA",
 
     // Hover: a slightly deeper tint so it stays visible on tinted chrome
@@ -22,19 +22,19 @@
     "--bg-selected": "color-mix(in srgb, #E6E6FA 78%, #000000)",
 
     // Islands / chrome surfaces
-    "--bg-frame": "#E6E6FA",
+    "--bg-frame": "color-mix(in srgb, #E6E6FA 84%, #000000)",
     "--bg-island": "#E6E6FA",
     "--bg-field": "#E6E6FA",
     "--bg-checkbox": "#E6E6FA",
     "--bg-toggle-off": "#E6E6FA",
-    "--bg-dialog": "#E6E6FA",
-    "--bg-popup-inline": "#E6E6FA",
-    "--bg-popup-advertiser": "#E6E6FA",
+    "--bg-dialog": "color-mix(in srgb, #E6E6FA 92%, #000000)",
+    "--bg-popup-inline": "color-mix(in srgb, #E6E6FA 92%, #000000)",
+    "--bg-popup-advertiser": "color-mix(in srgb, #E6E6FA 92%, #000000)",
     "--bg-button": "#E6E6FA",
     "--bg-control": "#E6E6FA",
     "--bg-tooltip": "#E6E6FA",
-    "--bg-tab-selected-inactive": "#E6E6FA",
-    "--bg-tree-selected-inactive": "#E6E6FA",
+    "--bg-tab-selected-inactive": "color-mix(in srgb, #E6E6FA 84%, #000000)",
+    "--bg-tree-selected-inactive": "color-mix(in srgb, #E6E6FA 84%, #000000)",
 
     // Borders: a deeper tint of the base so dividers, input outlines and
     // panel separators stay visible on the tinted chrome.
