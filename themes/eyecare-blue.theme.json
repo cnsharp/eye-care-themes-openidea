@@ -1,54 +1,53 @@
-// Sky Blue: a soft, low-glare light theme. The tint replaces the default
-// white surfaces; text, borders, selection and syntax keep the light base.
-// Ported from the IntelliJ Eye Care Themes plugin.
+// Sky Blue: a soft, low-glare light theme. Three-tier palette mirrored from
+// the IntelliJ Eye Care Themes plugin: light editor, tinted chrome, deeper frame.
 {
   "id": "eyecare-blue",
   "name": "Sky Blue",
   "kind": "light",
   "tokens": {
-    // Surfaces — the eye-care tint
-    "--bg-app": "#DCEAF5",
-    "--bg-elev": "color-mix(in srgb, #DCEAF5 92%, #000000)",
-    "--bg-popup": "#DCEAF5",
-    "--bg-floating-toolbar": "#DCEAF5",
-    "--bg-backdrop": "color-mix(in srgb, #DCEAF5 84%, #000000)",
-    "--bg-input": "#DCEAF5",
+    // Surfaces — editor tier (base tint lightened 35% toward white)
+    "--bg-app": "#C6D3DC",
+    "--bg-elev": "color-mix(in srgb, #C6D3DC 94%, #000000)",
+    "--bg-popup": "#C6D3DC",
+    "--bg-floating-toolbar": "#C6D3DC",
+    "--bg-backdrop": "color-mix(in srgb, #C6D3DC 90%, #000000)",
+    "--bg-input": "#E8F1F8",
 
-    // Hover: a slightly deeper tint so it stays visible on tinted chrome
-    "--bg-hover": "color-mix(in srgb, #DCEAF5 88%, #000000)",
-    "--bg-control-hover": "color-mix(in srgb, #DCEAF5 88%, #000000)",
-    // Selected row: deeper tint so it stands out against the tinted menu
-    "--bg-tree-selected": "color-mix(in srgb, #DCEAF5 78%, #000000)",
-    "--bg-selected": "color-mix(in srgb, #DCEAF5 78%, #000000)",
+    // Hover: subtle darkening so it stays visible on tinted chrome
+    "--bg-hover": "color-mix(in srgb, #C6D3DC 94%, #000000)",
+    "--bg-control-hover": "color-mix(in srgb, #C6D3DC 94%, #000000)",
+    // Selected row: slightly deeper than hover
+    "--bg-tree-selected": "color-mix(in srgb, #C6D3DC 90%, #000000)",
+    "--bg-selected": "color-mix(in srgb, #C6D3DC 90%, #000000)",
 
     // Islands / chrome surfaces
-    "--bg-frame": "color-mix(in srgb, #DCEAF5 84%, #000000)",
-    "--bg-island": "#DCEAF5",
-    "--bg-field": "#DCEAF5",
-    "--bg-checkbox": "#DCEAF5",
-    "--bg-toggle-off": "#DCEAF5",
-    "--bg-dialog": "color-mix(in srgb, #DCEAF5 92%, #000000)",
-    "--bg-popup-inline": "color-mix(in srgb, #DCEAF5 92%, #000000)",
-    "--bg-popup-advertiser": "color-mix(in srgb, #DCEAF5 92%, #000000)",
-    "--bg-button": "#DCEAF5",
-    "--bg-control": "#DCEAF5",
-    "--bg-tooltip": "#DCEAF5",
-    "--bg-tab-selected-inactive": "color-mix(in srgb, #DCEAF5 84%, #000000)",
-    "--bg-tree-selected-inactive": "color-mix(in srgb, #DCEAF5 84%, #000000)",
+    "--bg-frame": "#B9C5CE",
+    "--bg-island": "#C6D3DC",
+    "--bg-field": "#E8F1F8",
+    "--bg-checkbox": "#C6D3DC",
+    "--bg-toggle-off": "#C6D3DC",
+    "--bg-dialog": "color-mix(in srgb, #C6D3DC 94%, #000000)",
+    "--bg-popup-inline": "color-mix(in srgb, #C6D3DC 94%, #000000)",
+    "--bg-popup-advertiser": "color-mix(in srgb, #C6D3DC 94%, #000000)",
+    "--bg-button": "#C6D3DC",
+    "--bg-control": "#C6D3DC",
+    "--bg-tooltip": "#C6D3DC",
+    "--bg-tab-selected-inactive": "color-mix(in srgb, #C6D3DC 90%, #000000)",
+    "--bg-tree-selected-inactive": "color-mix(in srgb, #C6D3DC 90%, #000000)",
 
-    // Borders: a deeper tint of the base so dividers, input outlines and
-    // panel separators stay visible on the tinted chrome.
-    "--border": "color-mix(in srgb, #DCEAF5 80%, #000000)",
-    "--border-strong": "color-mix(in srgb, #DCEAF5 70%, #000000)",
-    "--border-popup": "color-mix(in srgb, #DCEAF5 80%, #000000)",
-    "--border-window": "color-mix(in srgb, #DCEAF5 70%, #000000)",
-    "--border-editor-tabs": "color-mix(in srgb, #DCEAF5 80%, #000000)",
-    "--border-button": "color-mix(in srgb, #DCEAF5 70%, #000000)",
-    "--border-checkbox": "color-mix(in srgb, #DCEAF5 70%, #000000)",
-    "--border-toggle": "color-mix(in srgb, #DCEAF5 70%, #000000)",
-    "--border-tab-selected-inactive": "color-mix(in srgb, #DCEAF5 70%, #000000)",
-    "--control-off": "color-mix(in srgb, #DCEAF5 70%, #000000)",
-    "--focus-ring-soft": "color-mix(in srgb, #DCEAF5 60%, #000000)",
+    // Borders: a gentle tint of the chrome so dividers, input outlines and
+    // panel separators stay visible without harsh contrast.
+    "--border": "color-mix(in srgb, #C6D3DC 88%, #000000)",
+    "--border-strong": "color-mix(in srgb, #C6D3DC 84%, #000000)",
+    "--border-popup": "color-mix(in srgb, #C6D3DC 88%, #000000)",
+    "--border-window": "color-mix(in srgb, #C6D3DC 84%, #000000)",
+    "--border-editor-tabs": "color-mix(in srgb, #C6D3DC 88%, #000000)",
+    "--border-button": "color-mix(in srgb, #C6D3DC 84%, #000000)",
+    "--border-checkbox": "color-mix(in srgb, #C6D3DC 84%, #000000)",
+    "--border-toggle": "color-mix(in srgb, #C6D3DC 84%, #000000)",
+    "--border-tab-selected-inactive": "color-mix(in srgb, #C6D3DC 84%, #000000)",
+    "--control-off": "color-mix(in srgb, #C6D3DC 84%, #000000)",
+    "--focus-ring-soft": "color-mix(in srgb, #C6D3DC 80%, #000000)",
 
     // Links (as in the IntelliJ version)
     "--link": "#0055B3"

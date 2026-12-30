@@ -1,11 +1,11 @@
-// Light Green editor scheme: keeps the eye-care tint on editor surfaces.
+// Light Green editor scheme: uses the light editor tier (base tint 35% toward white).
 // Syntax colours keep the light base of the theme.
 {
   "name": "Light Green",
   "tokens": {
-    "--bg-editor": "#C7EDCC",
-    "--bg-editor-inline": "#C7EDCC",
-    "--bg-editor-banner": "#C7EDCC",
-    "--bg-matched-brace": "color-mix(in srgb, #C7EDCC 80%, #000000)"
+    "--bg-editor": "#DBF3DE",
+    "--bg-editor-inline": "#DBF3DE",
+    "--bg-editor-banner": "#DBF3DE",
+    "--bg-matched-brace": "color-mix(in srgb, #DBF3DE 88%, #000000)"
   }
 }

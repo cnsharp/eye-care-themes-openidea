@@ -1,11 +1,11 @@
-// Lavender editor scheme: keeps the eye-care tint on editor surfaces.
+// Lavender editor scheme: uses the light editor tier (base tint 35% toward white).
 // Syntax colours keep the light base of the theme.
 {
   "name": "Lavender",
   "tokens": {
-    "--bg-editor": "#E6E6FA",
-    "--bg-editor-inline": "#E6E6FA",
-    "--bg-editor-banner": "#E6E6FA",
-    "--bg-matched-brace": "color-mix(in srgb, #E6E6FA 80%, #000000)"
+    "--bg-editor": "#EFEFFC",
+    "--bg-editor-inline": "#EFEFFC",
+    "--bg-editor-banner": "#EFEFFC",
+    "--bg-matched-brace": "color-mix(in srgb, #EFEFFC 88%, #000000)"
   }
 }
