@@ -1,11 +1,11 @@
 id = "cnsharp.eyecare"
 name = "Eye Care Themes"
-version = "0.3.0"
+version = "0.4.0"
 description = "Five soft, low-glare light themes (green, yellow, pink, blue and lavender) that tint the whole IDE instead of the default all-white UI."
 authors = ["CnSharp Studio <support@cnsharp.com>"]
 homepage = "https://www.cnsharp.com"
 license = "MIT"
-change-notes = "0.3.0 — Layered surface colors so toolbars, tabs and panels are visually distinct from the editor."
+change-notes = "0.4.0 — Softer three-tier palette matched to the IntelliJ version: lighter editor, tinted chrome, gentler borders and hover states."
 categories = ["themes"]
 icon = "icon.svg"
 engines.openidea = "^1.18"
